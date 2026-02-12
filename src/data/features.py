@@ -173,7 +173,7 @@ if __name__ == "__main__":
     print("Retours calculés")
     
     # Création des lags pour BTC
-    X, y = fe.create_lags(df_returns, target_col='BTC_Close', lags=[1,2,3])
+    X, y = fe.create_lags(df_returns, target_col="BTC_('Close', 'BTC-USD')", lags=[1,2,3])
     print(f"Features lags: {X.shape}")
     print(f"Cible: {y.shape}")
     

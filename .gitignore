@@ -14,7 +14,7 @@ env37/
 .DS_Store
 
 # Données (ne pas versionner les gros fichiers CSV)
-*.csv
+!*.csv
 !data/external/.gitkeep
 !data/raw/.gitkeep
 !data/processed/.gitkeep
