@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+env37/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Données (ne pas versionner les gros fichiers CSV)
+*.csv
+!data/external/.gitkeep
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.zip
+*.parquet
+
+# Notebooks checkpoint
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# Logs
+*.log
+experiments/**/model_summary.txt
+
+# Environnement
+.env
+config_local.yaml
+
+# Reports (garder .gitkeep mais pas les PDF)
+reports/*.pdf
+!reports/.gitkeep
