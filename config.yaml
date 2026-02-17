@@ -20,6 +20,6 @@ columns: ["Close", "Volume"]
 fill_method: "ffill"  # forward fill pour NaN
 resample_freq: "1D"   # fréquence quotidienne
 
-# Horizon de prévision (à valider avec Élève B)
+# Horizon de prévision 
 forecast_horizon: 1   # H = 1 jour
 max_lags: 10         # Nombre maximal de lags à tester

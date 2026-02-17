@@ -55,6 +55,7 @@ class VARModel(BaseModel):
             
             if self.selected_lags is None:
                 self.selected_lags = 1  # fallback
+                print(" Aucun lag sélectionné automatiquement, fallback à 1")
             
             # Entraîner avec les lags sélectionnés
             self.fitted_model = self.model.fit(self.selected_lags)
